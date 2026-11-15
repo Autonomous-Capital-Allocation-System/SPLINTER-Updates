@@ -1,5 +1,29 @@
 # SPLINTER changelog
 
+## 1.1.0 (2026-11-14)
+- PATTERN editing: almost right? Fix just the one bad piece.
+  - KEEP THIS turns what Chaos just played into a loop of 1, 2 or 4 bars that
+    repeats exactly. ENDLESS goes back to never-repeating Chaos.
+  - THAT ONE!: press it right after you hear the bad bit and SPLINTER opens
+    that step.
+  - A step strip shows every step. Click one to change its card, make it a
+    rest, change its length or slice size, add GATE or CRUSH, move, lock or
+    reroll it. Right-click rerolls a step at once.
+  - MUTATE changes one or two steps a little; REROLL and LOCK ALL (FULL view)
+    reroll everything you haven't locked. A / B lets you compare two versions.
+  - The pattern is saved with your project and in your own presets.
+- RHYTHM, CARDS and SOUND dice next to SURPRISE ME: each rolls one part and
+  keeps the rest.
+- Undo / redo for every change (arrows at the top, Ctrl+Z / Ctrl+Y), 100
+  steps. Replaces BACK.
+- VOCAL CHOP mode: put SPLINTER on a vocal (or a synth line) for an in-key
+  chopped hook. It finds the syllables and their notes, and re-pitches them to
+  your key (root + scale) with one of 12 motifs. Vocal cards (CHOP, STUTTER,
+  SCALE RUN, REVERSE TAIL, MELODY, PITCH DIVE, GATE, GRIT), Variation, Harmony
+  and HOLD. Six new presets. Still zero latency. Works best on a solo vocal.
+- User guide updated with pages for pattern editing and VOCAL CHOP.
+- Your 1.0 projects and presets load and sound exactly as before.
+
 ## 1.0.0 (2026-11-05)
 - First release.
 - HANDS: play SPLINTER with your hands through your webcam. Point at a pad and
