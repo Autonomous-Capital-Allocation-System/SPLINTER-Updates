@@ -1,5 +1,20 @@
 # SPLINTER changelog
 
+## 1.2.0 (2026-12-28)
+- LOOP and SLICE: drop in a loop, a vocal or a phrase, browse a folder, or record
+  from the track SPLINTER sits on. It locks to your tempo and slices itself;
+  adjust the cut points and edit each step. Swing, Tight, Chance and Nudge
+  reshape the groove; 60 groove combinations to start from.
+- SPLINTER Instrument (new, in the same installer): play your slices from MIDI
+  notes 48 and up, up to 48 cuts across four layered slots. Your SPLINTER
+  licence unlocks it.
+- HANDS: nine play styles, Grab and two-hand Duo. TAKE captures up to four
+  bars; KEEP brings them into PATTERN. Hand tracking runs fully offline.
+- Export: per-slot FX sends, stereo floating-point WAV, aligned pre-FX stems and
+  slice MIDI to drag into your DAW.
+- VOCAL CHOP: 2x Grit processing and an 8x HQ option for new sessions.
+- New 38-page user guide. 1.0 and 1.1 projects open and sound as before.
+
 ## 1.1.0 (2026-11-14)
 - PATTERN editing: almost right? Fix just the one bad piece.
   - KEEP THIS turns what Chaos just played into a loop of 1, 2 or 4 bars that
