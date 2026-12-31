@@ -1,5 +1,9 @@
 # SPLINTER changelog
 
+## 1.2.1 (2026-12-31)
+- Trial: the 1.5 second dry gap now comes first after 10 seconds, then every 22.5 seconds, also in bounces.
+- Licensed SPLINTER and SPLINTER Instrument sound and work exactly as in 1.2.0. Projects and presets open as before.
+
 ## 1.2.0 (2026-12-28)
 - LOOP and SLICE: drop in a loop, a vocal or a phrase, browse a folder, or record
   from the track SPLINTER sits on. It locks to your tempo and slices itself;
